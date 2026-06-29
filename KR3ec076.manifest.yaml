@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR3ec076/v1
+canonical_location: https://kanripo.org/bkk/KR3ec076/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 藥性能毒
+  identifiers:
+    krp: KR3ec076
+  tags:
+    kr-categories: KR3ec
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec076.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3ec076_001.yaml
+    hash: sha256:a29745df56340c44922af2a976968cbd9025da0cf68c0967e41426c0a300f11e
+table_of_contents: []
+hash: sha256:c640a81bd4255b01ff78b780a5b13522ce2213c91c5c0df4482513c21edc3c24
